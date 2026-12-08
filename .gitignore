@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+fit/
+docs/blog-mcp-tools.md
